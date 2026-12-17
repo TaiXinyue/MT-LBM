@@ -1,0 +1,4 @@
+# Tested rebuild environment; original historical versions were not recorded.
+# Python 3.12.14 was used for validation. No scikit-learn dependency is required.
+numpy==2.3.5
+scipy==1.17.0

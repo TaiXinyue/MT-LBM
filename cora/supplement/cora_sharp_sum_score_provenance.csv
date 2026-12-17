@@ -1,0 +1,3 @@
+source_file,sha256,records,family,transformation
+SHARP_all_configurations.csv,c71e917a46523658f929ae89ce24e99edeec887563414652907a34c5f0bb7666,50,bernoulli,"Retain scores and completion diagnostics; remove legacy eligibility flags, labels, timings and local paths. Current eligibility is recalculated without an occupancy requirement."
+SHARP_all_configurations(1).csv,b7f979c587acc1830d05599c8710bdcf4aec86430824e44ecfe28ca354c6a9a2,50,poisson,"Retain scores and completion diagnostics; remove legacy eligibility flags, labels, timings and local paths. Current eligibility is recalculated without an occupancy requirement."

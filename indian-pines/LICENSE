@@ -1,0 +1,17 @@
+SPDX-License-Identifier: GPL-2.0-or-later
+
+The experiment scripts and C++ extensions in this distribution are free
+software: you can redistribute and/or modify them under the terms of the
+GNU General Public License as published by the Free Software Foundation,
+either version 2 of the License, or (at your option) any later version.
+
+This software is distributed without any warranty; without even the implied
+warranty of merchantability or fitness for a particular purpose. See
+licenses/GPL-2.txt for the full terms.
+
+The shared observed-entry extension derives from dwLBM 0.1.1 and retains
+its GPL (>= 2) license.
+
+The software license does not apply to or relicense the original Indian
+Pines images and reference annotations, or grant new rights over third-party
+dependencies. Data attribution and source details are in the Data section of README.md.

@@ -1,0 +1,9 @@
+[
+  {
+    "dataset": "cora",
+    "url": "https://raw.githubusercontent.com/karenlatong/AGC-master/7425be3b6b9cc2b0adaf65b184f3cbb9beb1af7b/cora.mat",
+    "sha256": "31d47da712e8e3c839ffeff58a465d9995687049d34d7cd59a41eb7463081eb8",
+    "bytes": 157212,
+    "commit": "7425be3b6b9cc2b0adaf65b184f3cbb9beb1af7b"
+  }
+]
